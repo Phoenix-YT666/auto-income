@@ -1,0 +1,28 @@
+# 自动化赚钱工具集 依赖
+# Auto Income Toolkit Dependencies
+
+# AI核心
+anthropic>=0.30.0
+
+# 数据获取
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+selenium>=4.10.0
+
+# 数据分析
+pandas>=1.4.0
+numpy>=1.21.0
+
+# API接口
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# 任务调度
+schedule>=1.2.0
+
+# Web仪表盘
+dash>=2.10.0
+plotly>=5.10.0
+
+# 通知
+python-telegram-bot>=20.0
