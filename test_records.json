@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "source": "content",
+    "amount": 156.5,
+    "currency": "USD",
+    "description": "Blog post revenue",
+    "timestamp": "2026-06-10T03:16:08.533507"
+  },
+  {
+    "id": 2,
+    "source": "ecommerce",
+    "amount": 423.0,
+    "currency": "USD",
+    "description": "Digital product sale",
+    "timestamp": "2026-06-10T03:16:08.534505"
+  },
+  {
+    "id": 3,
+    "source": "affiliate",
+    "amount": 89.9,
+    "currency": "USD",
+    "description": "Amazon affiliate",
+    "timestamp": "2026-06-10T03:16:08.535733"
+  },
+  {
+    "id": 4,
+    "source": "content",
+    "amount": 201.0,
+    "currency": "USD",
+    "description": "Premium article",
+    "timestamp": "2026-06-10T03:16:08.536676"
+  }
+]
